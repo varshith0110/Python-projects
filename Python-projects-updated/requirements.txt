@@ -1,0 +1,5 @@
+groq
+PyMuPDF
+Pillow
+rich
+pytest
